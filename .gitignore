@@ -1,0 +1,18 @@
+# Generated application and downloadable packages
+/GinkgoPlot.html
+/dist/
+/RELEASE-MANIFEST.json
+
+# Local data, plots, logs, and test output
+/node_modules/
+/outputs/
+/spectra/added spectra/
+/plots/
+**/test-output/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+desktop.ini
+Thumbs.db

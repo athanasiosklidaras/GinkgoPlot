@@ -1,0 +1,24 @@
+{
+  "name": "ginkgoplot",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Local spectral plotting and analysis for private lab sharing.",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs --clean",
+    "build:working": "node tools/build.mjs",
+    "test": "node tools/run-checks.mjs",
+    "test:browser": "node tools/run-checks.mjs --browser",
+    "test:all": "npm test && npm run test:browser",
+    "verify:release": "node tools/release.mjs --verify-only",
+    "release": "node tools/release.mjs",
+    "manifest:release": "node tools/release.mjs --manifest-only"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "license": "SEE LICENSE IN LICENSE.md"
+}

@@ -1,0 +1,2484 @@
+[
+  {
+    "id": "acid-sulfates",
+    "name": "Acid sulfates",
+    "settings": {
+      "title": "CCS spectra dominated by acid sulfate",
+      "xMin": 1.7,
+      "xMax": 2.45,
+      "yMin": null,
+      "yMax": null,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": true,
+      "co2Min": 1.96,
+      "co2Max": 2.08,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "bandLabelDecimals": 2,
+      "bandLabelAutoPrecision": false,
+      "snapBands": false,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300,
+      "xTitle": "Wavelength (µm)",
+      "yTitle": "",
+      "xTitleVisible": true,
+      "yTitleVisible": true,
+      "titleX": null,
+      "titleY": null,
+      "xTitleX": null,
+      "xTitleY": null,
+      "yTitleX": null,
+      "yTitleY": null,
+      "co2Label": "Residual\natm CO₂",
+      "co2LabelX": null,
+      "co2LabelY": null,
+      "legendPlacement": "inside",
+      "legendX": null,
+      "legendY": null,
+      "parameterPrecision": 3
+    },
+    "spectra": [
+      {
+        "id": "25-group3-spectrum-bd2250-e81717088001",
+        "label": "Mawrth Vallis jarosite\n(FRT0000A425, 55px)",
+        "labelVisible": true,
+        "labelX": 1.7074718397671322,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "legendLabel": "",
+        "legendVisible": true,
+        "color": "#008000",
+        "style": "-",
+        "offset": -0.85,
+        "labelPadding": 0.6128313231554774,
+        "lineWidth": 2,
+        "co2Eligible": true,
+        "visible": true,
+        "convolution": null,
+        "smoothing": [
+          {
+            "type": "mean",
+            "width": 3
+          }
+        ],
+        "parameters": [
+          {
+            "id": "BD2210_2",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          },
+          {
+            "id": "BD2265",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          }
+        ]
+      },
+      {
+        "id": "88-group3-spectrum-bd2250-584ec0400c48",
+        "label": "NE Syrtis jarosite\n(FRT0000A053,18px)",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "legendLabel": "",
+        "legendVisible": true,
+        "color": "#8c9915",
+        "style": "-",
+        "offset": -1.7,
+        "labelPadding": -0.6,
+        "lineWidth": 2,
+        "co2Eligible": true,
+        "visible": true,
+        "convolution": null,
+        "smoothing": [
+          {
+            "type": "mean",
+            "width": 3
+          }
+        ],
+        "parameters": [
+          {
+            "id": "BD2210_2",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          },
+          {
+            "id": "BD2265",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          }
+        ]
+      },
+      {
+        "id": "lasf21a-44452-00e759c2772a",
+        "label": " Jarosite (LASF21A_44452)",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "legendLabel": "",
+        "legendVisible": true,
+        "color": "#000000",
+        "style": "-",
+        "offset": 0.8,
+        "labelPadding": 0.25,
+        "lineWidth": 2,
+        "co2Eligible": true,
+        "visible": true,
+        "convolution": null,
+        "smoothing": [],
+        "parameters": [
+          {
+            "id": "BD2210_2",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          },
+          {
+            "id": "BD2265",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          }
+        ]
+      },
+      {
+        "id": "c2xt05-48300-371d1bfb2dec",
+        "label": " Alunite (C2XT05_48300)",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "legendLabel": "",
+        "legendVisible": true,
+        "color": "#000000",
+        "style": "--",
+        "offset": 1.6,
+        "labelPadding": 0.15,
+        "lineWidth": 2,
+        "co2Eligible": true,
+        "visible": true,
+        "convolution": null,
+        "smoothing": [],
+        "parameters": [
+          {
+            "id": "BD2210_2",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          },
+          {
+            "id": "BD2265",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          }
+        ]
+      },
+      {
+        "id": "150-group1-spectrum-highbanddepth-dfaf205b2c84",
+        "label": "Terra Cimmeria-Sirenum alunite\n(FRT00009E4C, 17px)",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "legendLabel": "",
+        "legendVisible": true,
+        "color": "#008080",
+        "style": "-",
+        "offset": 0.03866819042337461,
+        "labelPadding": -0.25,
+        "lineWidth": 2,
+        "co2Eligible": true,
+        "visible": true,
+        "convolution": null,
+        "smoothing": [
+          {
+            "type": "mean",
+            "width": 3
+          }
+        ],
+        "parameters": [
+          {
+            "id": "BD2210_2",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          },
+          {
+            "id": "BD2265",
+            "version": "parameters-v1-8638a737dfc9-js2-046efda14505-6b3a3013239f-82f68fdbcd5e",
+            "yOffset": 0
+          }
+        ]
+      }
+    ],
+    "bands": [
+      {
+        "x": 1.76,
+        "bottom": -2,
+        "top": 1.63,
+        "label": "",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "labelPadding": null
+      },
+      {
+        "x": 1.85,
+        "bottom": -2,
+        "top": 0.72,
+        "label": "",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "labelPadding": null
+      },
+      {
+        "x": 2.16,
+        "bottom": -2,
+        "top": 1.4,
+        "label": "",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "labelPadding": null
+      },
+      {
+        "x": 2.22,
+        "bottom": -2,
+        "top": 0.98,
+        "label": "",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "labelPadding": null
+      },
+      {
+        "x": 2.27,
+        "bottom": -2,
+        "top": 0.62,
+        "label": "",
+        "labelVisible": true,
+        "labelX": null,
+        "labelY": null,
+        "labelFontSize": null,
+        "labelColor": null,
+        "labelRotation": null,
+        "labelAlign": null,
+        "labelPadding": null
+      }
+    ]
+  },
+  {
+    "id": "hydrated-sulfates",
+    "name": "Hydrated_sulfates",
+    "settings": {
+      "title": "CCS spectra dominated by hydrated sulfate",
+      "xMin": 1.7,
+      "xMax": 2.45,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": true,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "25-group3-spectrum-bd2250-e81717088001",
+        "label": "Mawrth Vallis jarosite\n(FRT0000A425, 55px)",
+        "color": "#008000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.85,
+        "labelPadding": 0.5,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "88-group3-spectrum-bd2250-584ec0400c48",
+        "label": "NE Syrtis jarosite\n(FRT0000A053,18px)",
+        "color": "#8c9915",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.7,
+        "labelPadding": -0.6,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "lasf21a-44452-00e759c2772a",
+        "label": " Jarosite (LASF21A_44452)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.8,
+        "labelPadding": 0.25,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "c2xt05-48300-371d1bfb2dec",
+        "label": " Alunite (C2XT05_48300)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 2,
+        "offset": 1.6,
+        "labelPadding": 0.15,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "150-group1-spectrum-highbanddepth-dfaf205b2c84",
+        "label": "Terra Cimmeria-Sirenum alunite\n(FRT00009E4C, 17px)",
+        "color": "#008080",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.05,
+        "labelPadding": -0.25,
+        "co2Eligible": true,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 1.76,
+        "bottom": -2,
+        "top": 1.63,
+        "label": ""
+      },
+      {
+        "x": 1.85,
+        "bottom": -2,
+        "top": 0.72,
+        "label": ""
+      },
+      {
+        "x": 2.16,
+        "bottom": -2,
+        "top": 1.4,
+        "label": ""
+      },
+      {
+        "x": 2.22,
+        "bottom": -2,
+        "top": 0.98,
+        "label": ""
+      },
+      {
+        "x": 2.27,
+        "bottom": -2,
+        "top": 0.62,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "carbonates-swir",
+    "name": "Carbonates_SWIR",
+    "settings": {
+      "title": "CCS carbonate spectra",
+      "xMin": 2.1,
+      "xMax": 2.6,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "73-group6-spectrum-cindex2-2a8f5dc8d4c3",
+        "label": " Circum-Hellas\n (FRT0000989C, 5590px)",
+        "color": "#9277ed",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -0.1,
+        "labelPadding": 0.1,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "88-group5-spectrum-cindex2-45adf335cfac",
+        "label": " NE Syrtis\n (FRT0000A053, 118px)",
+        "color": "#541f80",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -0.8,
+        "labelPadding": 0.4,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "7-group4-spectrum-cindex2-1b6fab3e221d",
+        "label": " Mawrth Vallis\n (FRT0000A600, 2268px)",
+        "color": "#367b7d",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1.5,
+        "labelPadding": 0.97,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "133-group2-spectrum-cindex2-cc5a4e59a2fc",
+        "label": " Terra Cimmeria-Sirenum\n (FRT00017199, 130850px)",
+        "color": "#3c6bfa",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -2.6,
+        "labelPadding": -0.05,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "92-group1-spectrum-cindex2-13ee38b81308",
+        "label": " NW Arabia Terra\n (FRT00008690, 162px)",
+        "color": "#3c00ff",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -3.1,
+        "labelPadding": 0.1,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "crb118a-0-1807-3b285b340bf0",
+        "label": " Calcite\n (CRB118a_0_1807)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.5,
+        "labelPadding": 0.2,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "crb144-375-29d7934f3b99",
+        "label": " Magnesite\n (CRB144_375)",
+        "color": "#000000",
+        "style": "-.",
+        "lineWidth": 1.5,
+        "offset": 1.3,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite\n (F1CC07B_18257)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": 2.4,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.52,
+        "bottom": -4,
+        "top": 2.1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "carbonates-mir",
+    "name": "Carbonates_MIR",
+    "settings": {
+      "title": "CCS carbonate spectra",
+      "xMin": 3.3,
+      "xMax": 3.9,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": false,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "73-group6-spectrum-cindex2-2a8f5dc8d4c3",
+        "label": " ",
+        "color": "#9277ed",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -0.4,
+        "labelPadding": -0.15,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "88-group5-spectrum-cindex2-45adf335cfac",
+        "label": " ",
+        "color": "#541f80",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1,
+        "labelPadding": -0.2,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "7-group4-spectrum-cindex2-1b6fab3e221d",
+        "label": " ",
+        "color": "#367b7d",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1.7,
+        "labelPadding": -0.15,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "133-group2-spectrum-cindex2-cc5a4e59a2fc",
+        "label": " ",
+        "color": "#3c6bfa",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -2.4,
+        "labelPadding": -0.15,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "92-group1-spectrum-cindex2-13ee38b81308",
+        "label": " ",
+        "color": "#3c00ff",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -3.2,
+        "labelPadding": -0.15,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "crb118a-0-1807-3b285b340bf0",
+        "label": " ",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.5,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "crb144-375-29d7934f3b99",
+        "label": " ",
+        "color": "#000000",
+        "style": "-.",
+        "lineWidth": 1.5,
+        "offset": 1.3,
+        "labelPadding": 0.4,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " ",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": 2.4,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 3.47,
+        "bottom": -4,
+        "top": 2.1,
+        "label": ""
+      },
+      {
+        "x": 3.85,
+        "bottom": -4,
+        "top": 2.3,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "39-carbonates-swir",
+    "name": "39_Carbonates_SWIR",
+    "settings": {
+      "title": "CCS carbonate spectra",
+      "xMin": 2.1,
+      "xMax": 2.6,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "39-group4-spectrum-cindex2-7086a2d24d8f",
+        "label": " Mawrth Vallis high CINDEX2\n (FRT00009326, 79px)",
+        "color": "#0000ff",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0,
+        "labelPadding": 0.65,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "39-group4-spectrum-ferrousslope-dc5a8c9cb7ef",
+        "label": " Mawrth Vallis high ferrous slope\n (FRT00009326, 69px)",
+        "color": "#008080",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1,
+        "labelPadding": -0.55,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "crb118a-0-1807-3b285b340bf0",
+        "label": " Calcite (CRB118a_0_1807)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.5,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "crb144-375-29d7934f3b99",
+        "label": " Magnesite (CRB144_375)",
+        "color": "#000000",
+        "style": "-.",
+        "lineWidth": 1.5,
+        "offset": 1.3,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite (F1CC07B_18257)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": 2.4,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.52,
+        "bottom": -2,
+        "top": 2.25,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "39-carbonates-mir",
+    "name": "39_Carbonates_MIR",
+    "settings": {
+      "title": "CCS carbonate spectra",
+      "xMin": 3.3,
+      "xMax": 3.9,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "39-group4-spectrum-cindex2-7086a2d24d8f",
+        "label": " Mawrth Vallis high CINDEX2\n (FRT00009326, 79px)",
+        "color": "#0000ff",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -0.4,
+        "labelPadding": -0.15,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "39-group4-spectrum-ferrousslope-dc5a8c9cb7ef",
+        "label": "Mawrth Vallis high ferrous slope\n (FRT00009326, 69px)",
+        "color": "#008080",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1,
+        "labelPadding": -0.2,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "crb118a-0-1807-3b285b340bf0",
+        "label": " Calcite (CRB118a_0_1807)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.5,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "crb144-375-29d7934f3b99",
+        "label": " Magnesite (CRB144_375)",
+        "color": "#000000",
+        "style": "-.",
+        "lineWidth": 1.5,
+        "offset": 1.3,
+        "labelPadding": 0.4,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite (F1CC07B_18257)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": 2.4,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 3.47,
+        "bottom": -2,
+        "top": 2.2,
+        "label": ""
+      },
+      {
+        "x": 3.85,
+        "bottom": -2,
+        "top": 2.35,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "ferrous-phase-swir",
+    "name": "Ferrous_phase_SWIR",
+    "settings": {
+      "title": "CCS ferrous spectra",
+      "xMin": 1,
+      "xMax": 2.6,
+      "continuum": false,
+      "normalization": "minmax",
+      "normWavelength": 2.2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": -0.3,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jb765-24526-e05354eebbc6",
+        "label": " Glauconite",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.3,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "cel101-c1ea19a-a7241807b770",
+        "label": " Celadonite",
+        "color": "#808080",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": 0.6,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1dh010-19766-8b3235724729",
+        "label": " Forsterite",
+        "color": "#808080",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": 0.9,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 1.1,
+        "bottom": -2,
+        "top": 0.83,
+        "label": ""
+      },
+      {
+        "x": 1.9,
+        "bottom": -2,
+        "top": 1.25,
+        "label": ""
+      },
+      {
+        "x": 2.31,
+        "bottom": -2,
+        "top": 1.18,
+        "label": ""
+      },
+      {
+        "x": 2.36,
+        "bottom": -2,
+        "top": 1.18,
+        "label": ""
+      },
+      {
+        "x": 2.52,
+        "bottom": -2,
+        "top": 0.2,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "ferrous-phase-mawrth-vallis",
+    "name": "Ferrous_phase_Mawrth_Vallis",
+    "settings": {
+      "title": "CCS ferrous spectra",
+      "xMin": 1,
+      "xMax": 2.6,
+      "continuum": false,
+      "normalization": "none",
+      "normWavelength": 1,
+      "normMethod": "nearest",
+      "maskCO2": true,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "39-group2-spectrum-bd2250-c428e98f582f",
+        "label": " FRT00009326\n ferrous (24px)",
+        "color": "#918f4d",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1,
+        "labelPadding": 0.005,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "39-group6-spectrum-highbanddepth-78b73b32579a",
+        "label": " FRT00009326\n less ferrous (21px)",
+        "color": "#918f4d",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": -0.96,
+        "labelPadding": -0.012,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "1-group1-spectrum-ferrousslope-fb20783e98b3",
+        "label": " FRT00003BFB\n ferrous (100px)",
+        "color": "#ff6a00",
+        "style": "-",
+        "lineWidth": 1.5,
+        "offset": -1.015,
+        "labelPadding": 0.002,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "1-group2-spectrum-kaolin-6bccbe85247d",
+        "label": " FRT00003BFB\n less ferrous (36px)",
+        "color": "#ff6a00",
+        "style": "--",
+        "lineWidth": 1.5,
+        "offset": -0.98,
+        "labelPadding": -0.023,
+        "co2Eligible": true,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 3.47,
+        "bottom": -2,
+        "top": -0.3,
+        "label": ""
+      },
+      {
+        "x": 3.85,
+        "bottom": -2,
+        "top": -0.1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "jarosite",
+    "name": "Jarosite",
+    "settings": {
+      "title": "CCS clay spectra with weak jarosite features",
+      "xMin": 1.7,
+      "xMax": 2.45,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": true,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "25-group1-spectrum-highbanddepth-60a9bc3f617e",
+        "label": " Mawrth Vallis\n (FRT0000A425, 27px)",
+        "color": "#4ca130",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.1,
+        "labelPadding": 0.6,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "89-group2-spectrum-highbanddepth-3fb573d87da0",
+        "label": " NE Syrtis\n (FRT00009971, 70px)",
+        "color": "#699123",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.9,
+        "labelPadding": -0.4,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "92-group2-spectrum-highbanddepth-ff8ea5fd6e78",
+        "label": " NW Arabia Terra\n (FRT00008690, 154px)",
+        "color": "#59c286",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.6,
+        "labelPadding": -0.2,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "125-group2-spectrum-highbanddepth-a42d3bd36535",
+        "label": " Terra Cimmeria-Sirenum\n (FRT00010817, 112px)",
+        "color": "#286b2a",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.6,
+        "labelPadding": -0.3,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "lasf21a-44452-00e759c2772a",
+        "label": " Jarosite (LASF21A_44452)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.8,
+        "labelPadding": 0.25,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 1.85,
+        "bottom": -4,
+        "top": 0.72,
+        "label": ""
+      },
+      {
+        "x": 2.265,
+        "bottom": -4,
+        "top": 0.62,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "kaolinite-halloysite-2-2",
+    "name": "Kaolinite/halloysite 2.2",
+    "settings": {
+      "title": "CCS kaolin spectra",
+      "xMin": 2.1,
+      "xMax": 2.27,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "kao-103-9554-6bc078e29567",
+        "label": " Kaolinite\n (KAO103_9554)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.5,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jba46-24849-5df6a7c8e293",
+        "label": " Halloysite\n (BKR1JBA46_24849)",
+        "color": "#808080",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.9,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "chignik-mean-pt1to5-73d3f9df0dea",
+        "label": " Chignik\n (SuperCam sol 681)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 2,
+        "offset": 0.4,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "149-group2-spectrum-kaolin-9cf476d4289a",
+        "label": " NE Syrtis\n (HRL0000B404, 37px)",
+        "color": "#fc03f0",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.3,
+        "labelPadding": 0.35,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "133-group2-spectrum-kaolin-dab1578bfcb2",
+        "label": " Terra Cimmeria-Sirenum\n (FRT00017199, 24824px)",
+        "color": "#a1159c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1,
+        "labelPadding": 0,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "58-group2-spectrum-kaolin-b0a897f0c670",
+        "label": " Valles Marineris\n (FRT0000D23E, 56px)",
+        "color": "#be63ff",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.8,
+        "labelPadding": 0.2,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "25-group2-spectrum-kaolin-b75110ff0493",
+        "label": " Mawrth Vallis\n (FRT0000A425, 167px)",
+        "color": "#756eff",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.5,
+        "labelPadding": 0.05,
+        "co2Eligible": true,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.165,
+        "bottom": -4,
+        "top": 1.55,
+        "label": ""
+      },
+      {
+        "x": 2.205,
+        "bottom": -4,
+        "top": 1.24,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "kaolinite-halloysite-1-4-and-1-9",
+    "name": "Kaolinite/halloysite 1.4 and 1.9",
+    "settings": {
+      "title": "CCS kaolin spectra",
+      "xMin": 2,
+      "xMax": 2.35,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": true,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6,
+      "height": 10,
+      "fontSize": 9,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "kao-103-9554-6bc078e29567",
+        "label": " ",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.5,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jba46-24849-5df6a7c8e293",
+        "label": " ",
+        "color": "#808080",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.9,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "149-group2-spectrum-kaolin-9cf476d4289a",
+        "label": " ",
+        "color": "#fc03f0",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.4,
+        "labelPadding": 0.35,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "141-group2-spectrum-kaolin-f9ee24de693b",
+        "label": " ",
+        "color": "#ff006a",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.35,
+        "labelPadding": 0.12,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "133-group2-spectrum-kaolin-dab1578bfcb2",
+        "label": " ",
+        "color": "#a1159c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.05,
+        "labelPadding": 0,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "65-group2-spectrum-kaolin-b32089114df3",
+        "label": " ",
+        "color": "#7300ff",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.9,
+        "labelPadding": -0.37,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "58-group2-spectrum-kaolin-b0a897f0c670",
+        "label": " ",
+        "color": "#be63ff",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.6,
+        "labelPadding": -0.4,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "25-group2-spectrum-kaolin-b75110ff0493",
+        "label": " ",
+        "color": "#756eff",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.5,
+        "labelPadding": -0.5,
+        "co2Eligible": true,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.165,
+        "bottom": -4,
+        "top": 1.55,
+        "label": ""
+      },
+      {
+        "x": 2.205,
+        "bottom": -4,
+        "top": 1.24,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "nontronite-fe-mg-smectite-saponite",
+    "name": "Nontronite-Fe/Mg-smectite-saponite",
+    "settings": {
+      "title": "CCS Fe/Mg-unit spectra",
+      "xMin": 2.21,
+      "xMax": 2.42,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 10,
+      "height": 10,
+      "fontSize": 13,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "nbjb26-f1-22690-d972a2d117fc",
+        "label": " Nontronite\n (NBJB26_f1)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.5,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "ps-24a-f2-12061-fb3a527ae555",
+        "label": " Saponite\n (PS-24A_f2)",
+        "color": "#808080",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.12,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "c1jb761a-f1-26367-bfa84e2e7c74",
+        "label": " Ferrosaponite\n (C1JB761A_f1)",
+        "color": "#808080",
+        "style": "--",
+        "lineWidth": 2,
+        "offset": 0.7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "5-group4-spectrum-highbanddepth-00a0c2703271",
+        "label": " Mawrth Vallis\n (FRT000089F7, 641px)",
+        "color": "#ba951c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.8,
+        "labelPadding": 0.07,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "101-group5-spectrum-highbanddepth-deffe8f23c7d",
+        "label": " Valles Marineris\n (FRT00008E5D, 40px)",
+        "color": "#fa0000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.66,
+        "labelPadding": 0.1,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "131-group6-spectrum-highbanddepth-69d82b54827b",
+        "label": " Terra Cimmeria-Sirenum\n (FRT000094C2, 33px)",
+        "color": "#fa6c00",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.4,
+        "labelPadding": 0.05,
+        "co2Eligible": true,
+        "visible": true
+      },
+      {
+        "id": "50-group6-spectrum-highbanddepth-20e838928b4c",
+        "label": " NE Syrtis\n (HRL00006408, 242px)",
+        "color": "#ad3232",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.1,
+        "labelPadding": 0.05,
+        "co2Eligible": true,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.285,
+        "bottom": -4,
+        "top": 1.13,
+        "label": ""
+      },
+      {
+        "x": 2.405,
+        "bottom": -4,
+        "top": 1.8,
+        "label": ""
+      },
+      {
+        "x": 2.295,
+        "bottom": -5,
+        "top": 0.33,
+        "label": ""
+      },
+      {
+        "x": 2.305,
+        "bottom": -4,
+        "top": -0.35,
+        "label": ""
+      },
+      {
+        "x": 2.385,
+        "bottom": -4,
+        "top": 0.75,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "kaolinite-reference-only",
+    "name": "Kaolinite_reference_only",
+    "settings": {
+      "title": "",
+      "xMin": 2.08,
+      "xMax": 2.27,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 10,
+      "height": 10,
+      "fontSize": 13,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "kao-103-9554-6bc078e29567",
+        "label": " Laboratory Kaolinite\n (KAO103_9554)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.5,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "crism-typespec-kaolinite-mica-files-59050c712cb8",
+        "label": " Kaolinite\n CRISM type spectrum",
+        "color": "#808080",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.9,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "chignik-mean-pt1to5-73d3f9df0dea",
+        "label": " Chignik\n (SuperCam sol 681)",
+        "color": "#000000",
+        "style": "--",
+        "lineWidth": 2,
+        "offset": 0.4,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.285,
+        "bottom": -4,
+        "top": 1.13,
+        "label": ""
+      },
+      {
+        "x": 2.405,
+        "bottom": -4,
+        "top": 1.8,
+        "label": ""
+      },
+      {
+        "x": 2.295,
+        "bottom": -5,
+        "top": 0.33,
+        "label": ""
+      },
+      {
+        "x": 2.305,
+        "bottom": -4,
+        "top": -0.35,
+        "label": ""
+      },
+      {
+        "x": 2.385,
+        "bottom": -4,
+        "top": 0.75,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "al-si-oh-lab-minerals-no-continuum-removal",
+    "name": "Al/Si-OH  lab minerals no continuum removal",
+    "settings": {
+      "title": "",
+      "xMin": 2.12,
+      "xMax": 2.27,
+      "continuum": false,
+      "normalization": "minmax",
+      "normWavelength": 2.12,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 8,
+      "height": 14,
+      "fontSize": 13,
+      "spectrumLabels": true,
+      "bandLabels": true,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "bir1jb870-23251-f33cb3ead2a3",
+        "label": " Allophane\n (SAMPLE NAME)",
+        "color": "#1f77b4",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.5,
+        "labelPadding": -0.35,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "alunite-gds83-1132-12739-f1141759c212",
+        "label": " Alunite\n (SAMPLE NAME)",
+        "color": "#ff7f0e",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 2.8,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb919b-23301-438ad73039c7",
+        "label": " Beidellite\n (SAMPLE NAME)",
+        "color": "#2ca02c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 2,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "hal001-2-f1-4418-7e67a236d60e",
+        "label": " Halloysite\n (SAMPLE NAME)",
+        "color": "#d62728",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.65,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jb782d-24552-6911af9d9956",
+        "label": " Illite\n (SAMPLE NAME)",
+        "color": "#9467bd",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.35,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb871-23252-2df03187f711",
+        "label": " Imogolite\n (SAMPLE NAME)",
+        "color": "#8c564b",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.72,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "kao101-0-f1-2987-0a107cba3223",
+        "label": " Kaolinite\n (SAMPLE NAME)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.2,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "mon106-1-7535-3d93384169bc",
+        "label": " Montmorillonite\n (SAMPLE NAME)",
+        "color": "#e377c2",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.4,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "opa001c-1-f2-9027-54cb89b16229",
+        "label": " Opal\n (SAMPLE NAME)",
+        "color": "#17becf",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.75,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.285,
+        "bottom": -4,
+        "top": 1.13,
+        "label": ""
+      },
+      {
+        "x": 2.405,
+        "bottom": -4,
+        "top": 1.8,
+        "label": ""
+      },
+      {
+        "x": 2.295,
+        "bottom": -5,
+        "top": 0.33,
+        "label": ""
+      },
+      {
+        "x": 2.305,
+        "bottom": -4,
+        "top": -0.35,
+        "label": ""
+      },
+      {
+        "x": 2.385,
+        "bottom": -4,
+        "top": 0.75,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "al-si-oh-lab-minerals-continuum-removal",
+    "name": "Al/Si-OH  lab minerals continuum removal",
+    "settings": {
+      "title": "",
+      "xMin": 2.12,
+      "xMax": 2.24,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.12,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 10,
+      "height": 6,
+      "fontSize": 13,
+      "spectrumLabels": false,
+      "bandLabels": false,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "bir1jb870-23251-f33cb3ead2a3",
+        "label": " Allophane\n (SAMPLE NAME)",
+        "color": "#1f77b4",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "alunite-gds83-1132-12739-f1141759c212",
+        "label": " Alunite\n (SAMPLE NAME)",
+        "color": "#ff7f0e",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb919b-23301-438ad73039c7",
+        "label": " Beidellite\n (SAMPLE NAME)",
+        "color": "#2ca02c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "hal001-2-f1-4418-7e67a236d60e",
+        "label": " Halloysite\n (SAMPLE NAME)",
+        "color": "#d62728",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jb782d-24552-6911af9d9956",
+        "label": " Illite\n (SAMPLE NAME)",
+        "color": "#9467bd",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb871-23252-2df03187f711",
+        "label": " Imogolite\n (SAMPLE NAME)",
+        "color": "#8c564b",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "kao101-0-f1-2987-0a107cba3223",
+        "label": " Kaolinite\n (SAMPLE NAME)",
+        "color": "#000000",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "mon106-1-7535-3d93384169bc",
+        "label": " Montmorillonite\n (SAMPLE NAME)",
+        "color": "#e377c2",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "opa001c-1-f2-9027-54cb89b16229",
+        "label": " Opal\n (SAMPLE NAME)",
+        "color": "#17becf",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.12608,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.13269,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.1393,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.1459,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.15251,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.15912,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.16572,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.17233,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.17894,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.18555,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.19216,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.19877,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.20538,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.21199,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.2186,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.22521,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.23182,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      },
+      {
+        "x": 2.23843,
+        "bottom": -4,
+        "top": -0.02,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "all-relevant-minerals-0-4-2-5-microns",
+    "name": "All relevant minerals 0.4-2.5 microns",
+    "settings": {
+      "title": "",
+      "xMin": 0.4,
+      "xMax": 2.6,
+      "continuum": false,
+      "normalization": "none",
+      "normWavelength": 2.12,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 6.666,
+      "height": 24,
+      "fontSize": 13,
+      "spectrumLabels": false,
+      "bandLabels": false,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "c2xt05-48300-371d1bfb2dec",
+        "label": " Alunite (C2XT05_48300)",
+        "color": "#00D600",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.6,
+        "labelPadding": 0.15,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "lasf21a-44452-00e759c2772a",
+        "label": " Jarosite (LASF21A_44452)",
+        "color": "#2ca02c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.9,
+        "labelPadding": 0.25,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite (F1CC07B_18257)",
+        "color": "#C685FF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.45,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "cacb28-f1-f1-f1-f1-f1-17954-2f7398af3eb6",
+        "label": " Magnesite (CRB144_375)",
+        "color": "#9467BD",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.4,
+        "labelPadding": 0.4,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "c1zl06-f1-f1-f1-f1-f1-49018-dfbfa9bde824",
+        "label": " Hematite (SAMPLE NAME)",
+        "color": "#d1a700",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.2,
+        "labelPadding": 0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "nbjb26-f1-22690-d972a2d117fc",
+        "label": " Nontronite\n (NBJB26_f1)",
+        "color": "#D62728",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.6,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "c1jb761a-f1-26367-bfa84e2e7c74",
+        "label": " Ferrosaponite\n (C1JB761A_f1)",
+        "color": "#FF8A8B",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "ps-24a-f2-12061-fb3a527ae555",
+        "label": " Saponite\n (PS-24A_f2)",
+        "color": "#7D0001",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.5,
+        "labelPadding": 0.12,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb870-23251-f33cb3ead2a3",
+        "label": " Allophane\n (SAMPLE NAME)",
+        "color": "#3E6C73",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.5,
+        "labelPadding": -0.35,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb919b-23301-438ad73039c7",
+        "label": " Beidellite\n (SAMPLE NAME)",
+        "color": "#a4e3eb",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.7,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "hal001-f1-6016-18c3855ec541",
+        "label": " Halloysite\n (SAMPLE NAME)",
+        "color": "#00E5FF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.4,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jb782d-24552-6911af9d9956",
+        "label": " Illite\n (SAMPLE NAME)",
+        "color": "#6DC6D1",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb871-23252-2df03187f711",
+        "label": " Imogolite\n (SAMPLE NAME)",
+        "color": "#99ADB0",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.95,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "kao101-0-f1-2987-0a107cba3223",
+        "label": " Kaolinite\n (SAMPLE NAME)",
+        "color": "#3F96A1",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.5,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "mon106-1-7535-3d93384169bc",
+        "label": " Montmorillonite\n (SAMPLE NAME)",
+        "color": "#90ccd4",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.9,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "opa001c-1-f2-9027-54cb89b16229",
+        "label": " Opal\n (SAMPLE NAME)",
+        "color": "#17BECF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.75,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 0.866,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 1.4,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 1.9,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.2,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.3,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "id": "all-relevant-minerals-2-1-2-6-microns",
+    "name": "All relevant minerals 2.1-2.6 microns",
+    "settings": {
+      "title": "",
+      "xMin": 2.1,
+      "xMax": 2.5,
+      "continuum": true,
+      "normalization": "minmax",
+      "normWavelength": 2.12,
+      "normMethod": "nearest",
+      "maskCO2": false,
+      "co2Min": 1.94,
+      "co2Max": 2.11,
+      "width": 10,
+      "height": 24,
+      "fontSize": 13,
+      "spectrumLabels": false,
+      "bandLabels": false,
+      "grid": false,
+      "legend": false,
+      "yTicks": false,
+      "dpi": 300
+    },
+    "spectra": [
+      {
+        "id": "c2xt05-48300-371d1bfb2dec",
+        "label": " Alunite (C2XT05_48300)",
+        "color": "#00D600",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 2,
+        "labelPadding": 0.15,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "lasf21a-44452-00e759c2772a",
+        "label": " Jarosite (LASF21A_44452)",
+        "color": "#2ca02c",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 1.45,
+        "labelPadding": 0.25,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "f1cc07b-18257-3c3a4f815b57",
+        "label": " Siderite (F1CC07B_18257)",
+        "color": "#C685FF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": 0.8,
+        "labelPadding": -0.1,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "cacb28-f1-f1-f1-f1-f1-17954-2f7398af3eb6",
+        "label": " Magnesite (CRB144_375)",
+        "color": "#9467BD",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -0.09,
+        "labelPadding": 0.4,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "nbjb26-f1-22690-d972a2d117fc",
+        "label": " Nontronite\n (NBJB26_f1)",
+        "color": "#D62728",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.1,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "c1jb761a-f1-26367-bfa84e2e7c74",
+        "label": " Ferrosaponite\n (C1JB761A_f1)",
+        "color": "#FF8A8B",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -1.7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "ps-24a-f2-12061-fb3a527ae555",
+        "label": " Saponite\n (PS-24A_f2)",
+        "color": "#7D0001",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -2.15,
+        "labelPadding": 0.12,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb870-23251-f33cb3ead2a3",
+        "label": " Allophane\n (SAMPLE NAME)",
+        "color": "#3E6C73",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.1,
+        "labelPadding": -0.35,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb919b-23301-438ad73039c7",
+        "label": " Beidellite\n (SAMPLE NAME)",
+        "color": "#a4e3eb",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -3.65,
+        "labelPadding": -0.3,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "hal001-f1-6016-18c3855ec541",
+        "label": " Halloysite\n (SAMPLE NAME)",
+        "color": "#00E5FF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -4.15,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bkr1jb782d-24552-6911af9d9956",
+        "label": " Illite\n (SAMPLE NAME)",
+        "color": "#6DC6D1",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -4.7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "bir1jb871-23252-2df03187f711",
+        "label": " Imogolite\n (SAMPLE NAME)",
+        "color": "#99ADB0",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -5.5,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "kao101-0-f1-2987-0a107cba3223",
+        "label": " Kaolinite\n (SAMPLE NAME)",
+        "color": "#3F96A1",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -6.1,
+        "labelPadding": 0,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "mon106-1-7535-3d93384169bc",
+        "label": " Montmorillonite\n (SAMPLE NAME)",
+        "color": "#90ccd4",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -6.6,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      },
+      {
+        "id": "opa001c-1-f2-9027-54cb89b16229",
+        "label": " Opal\n (SAMPLE NAME)",
+        "color": "#17BECF",
+        "style": "-",
+        "lineWidth": 2,
+        "offset": -7,
+        "labelPadding": 0.05,
+        "co2Eligible": false,
+        "visible": true
+      }
+    ],
+    "bands": [
+      {
+        "x": 2.155,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.186,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.22,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.28,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.29,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.307,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      },
+      {
+        "x": 2.32,
+        "bottom": -4,
+        "top": 20,
+        "label": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+* text=auto
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.csv -text
+*.tsv -text
+spectra/** -text
+*.TAB -text
+*.LBL -text
+*.asc -text
+*.cmd text eol=crlf
+*.png binary
+*.ttf binary
+*.gz binary
+*.xlsx binary

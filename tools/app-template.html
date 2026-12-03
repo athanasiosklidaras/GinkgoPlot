@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8ee">
+  <title>GinkgoPlot v0.2 · Spectral plotting</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="leaf-color" x1="12%" y1="92%" x2="74%" y2="8%">
+            <stop stop-color="#345639"/><stop offset=".56" stop-color="#758842"/><stop offset="1" stop-color="#a5a74e"/>
+          </linearGradient>
+          <path id="leaf-blade" d="M14 51C18 39 10 26 6 16C4 11 5 7 9 5C13 6 14 4 18 4Q21 2 25 4Q28 5 31 4Q38 5 41 10Q42 13 38 20Q40 20 45 14Q48 12 50 16Q51 19 55 21Q59 23 56 27Q55 28 59 29Q62 31 60 35Q64 40 61 43Q62 48 58 50C54 53 45 49 37 48C27 46 19 47 14 51Z"/>
+          <clipPath id="leaf-edge"><use href="#leaf-blade"/></clipPath>
+        </defs>
+        <path d="M8 61Q13 54 16 46" fill="none" stroke="#526b3d" stroke-width="2.5" stroke-linecap="round"/>
+        <use href="#leaf-blade" fill="url(#leaf-color)"/>
+        <g clip-path="url(#leaf-edge)" fill="none" stroke="#e4dc80" stroke-opacity=".66" stroke-width=".75">
+          <path d="M14 52Q19 35 8 3M14 52Q20 33 14 2M14 52Q21 33 20 1M14 52Q22 30 27 1M14 52Q25 27 34 2M14 52Q27 28 41 6M14 52Q30 29 49 11M14 52Q35 29 54 16M14 52Q34 33 59 21M14 52Q37 34 62 27M14 52Q35 38 64 33M14 52Q37 41 64 40M14 52Q34 44 62 47"/>
+        </g>
+      </svg><span>GinkgoPlot</span><span class="release-version">v0.2</span>
+      <div class="ginkgo-controls">
+        <button id="ginkgo-invite" type="button" aria-label="Show Ginkgo now" title="Show a new Ginkgo image and location"><img class="ginkgo-portrait" alt="" draggable="false"></button>
+        <button id="ginkgo-visits-toggle" type="button" role="switch" aria-label="Automatic Ginkgo visits" aria-checked="true" title="Turn off automatic Ginkgo visits"></button>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="save-status" class="save-status" aria-live="polite"></span>
+      <button id="new-plot" class="button quiet">New<span class="wide-only"> plot</span></button>
+      <button id="open-project" class="button quiet">Open<span class="wide-only"> project</span></button>
+      <div class="menu-wrap save-actions">
+        <button id="save-project" class="button secondary" title="Save plot (Ctrl+S)" aria-keyshortcuts="Control+S">Save</button>
+        <button id="save-options" class="icon-button" aria-label="Save options" aria-expanded="false" aria-controls="save-menu"><span class="caret" aria-hidden="true"></span></button>
+        <div id="save-menu" class="dropdown" hidden>
+          <button id="save-file-as"><strong>Save project file as…</strong><small>Choose a file, including an existing file to replace · Ctrl+Shift+S</small></button>
+          <button id="save-browser-as"><strong>Save in My plots…</strong><small>Name or replace a plot in this browser</small></button>
+        </div>
+      </div>
+      <div class="menu-wrap">
+        <button id="export-button" class="button primary" aria-expanded="false" aria-controls="export-menu"><span aria-hidden="true">↓</span> Export <span class="caret" aria-hidden="true"></span></button>
+        <div id="export-menu" class="dropdown" hidden>
+          <button data-export="png"><strong>PNG image</strong><small id="png-details">300 dpi</small></button>
+          <button data-export="csv"><strong>Plotted data</strong><small>CSV with processed values</small></button>
+          <button data-export="parameters"><strong>Parameter results</strong><small>CSV with values, units and quality flags</small></button>
+          <button data-export="project"><strong>Editable project</strong><small>JSON with settings and imported spectra</small></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="workbench">
+    <aside class="library panel" aria-label="Spectral library">
+      <div class="panel-head">
+        <span class="panel-symbol" aria-hidden="true">▤</span>
+        <h2>Spectral library</h2>
+        <button id="refresh-library" type="button" class="button quiet compact" title="Refresh spectra from disk; first choose the GinkgoPlot app folder">↻ Refresh</button>
+        <div class="menu-wrap import-wrap">
+          <button id="import-spectrum" class="button quiet compact" title="Import spectra" aria-haspopup="true" aria-expanded="false"><span aria-hidden="true">+</span> Import</button>
+          <div id="import-menu" class="dropdown" hidden>
+            <button id="import-files"><strong>CSV or text files</strong><small id="import-file-help">Browser only · connect the disk library with Refresh</small></button>
+            <button id="import-folder"><strong>Spectra folder</strong><small id="import-folder-help">Browser only · grouped by subfolders</small></button>
+          </div>
+        </div>
+      </div>
+      <div class="library-filters">
+        <label for="folder-filter">Browse folders</label>
+        <select id="folder-filter"><option value="">All library spectra</option></select>
+        <button id="add-folder" class="button secondary compact" hidden>Add all spectra in this folder</button>
+        <label class="search-box"><span aria-hidden="true"></span><input id="search" type="search" placeholder="Find a sample or group" aria-label="Search spectra" autocomplete="off"></label>
+        <div id="kind-filters" class="segmented" aria-label="Spectrum type">
+          <button data-kind="all" aria-pressed="true">All</button>
+          <button data-kind="laboratory" aria-pressed="false">Laboratory</button>
+          <button data-kind="planetary" aria-pressed="false">Spacecraft</button>
+          <button data-kind="organism" aria-pressed="false">Organism</button>
+          <button data-kind="other" aria-pressed="false">Other</button>
+          <button data-kind="imported" aria-pressed="false">Browser only</button>
+        </div>
+        
+        <details id="library-refresh-help" class="field-help"><summary>Details</summary><p id="library-storage-status" class="field-help" role="status"></p><p>First click Refresh and choose the GinkgoPlot folder containing GinkgoPlot.html and spectra. Allow read/write access. Refresh rereads spectra and saves the library into GinkgoPlot.html, without Node.js or a command file.</p><p>When connected, Import copies valid originals into the selected library folder, or spectra/added spectra, and refreshes the app. Existing files with different contents are preserved by using a numbered filename.</p><p>Without a connection, Import stores samples only in this browser. Export an editable project to keep samples used in it. Browsers without folder write access can refresh from a selected folder and download an updated GinkgoPlot.html.</p><p>Changed and removed sources are archived for existing plots and examples. They disappear from the current library list, while the saved original remains available to those plots.</p><button id="change-library-folder" type="button" class="button quiet compact">Choose library folder…</button><button id="library-last-report" class="button quiet compact" type="button" hidden>Last refresh report</button>
+          <p>Folders laboratory spectra, spacecraft spectra, and organism spectra select the matching category. Other folders appear under Other. Browser only shows temporary browser imports. Legacy laboratory and non-laboratory layouts are still recognized.</p>
+          <p>Subfolders are groups. Laboratory labels use the group folder name, with the filename below it. Spacecraft and organism subfolders also become project / collection filters; any name works. Original source projects remain available.</p>
+          <p>Other new labels use the recorded sample name or filename. Labels are editable under Spectra. Saved plot labels retain your edits.</p>
+        </details>
+        <label class="sr-only" for="project-filter">Filter by project or collection</label>
+        <select id="project-filter"><option value="">All projects / collections</option></select>
+        <label class="sr-only" for="group-filter">Filter by group</label>
+        <select id="group-filter"><option value="">All groups</option></select>
+        <div id="library-count" class="library-count">Loading spectra…</div>
+        <details id="import-results" hidden>
+          <summary>Import results</summary>
+          <p id="import-result-summary" role="status"></p>
+          <ul id="import-result-list"></ul>
+        </details>
+      </div>
+      <div id="library-list" class="library-list" aria-label="Matching spectra"></div>
+      <section class="preview" aria-label="Spectrum preview">
+        <div class="ginkgo-perch" aria-hidden="true"><span><img class="ginkgo-portrait" alt="" draggable="false"></span></div>
+        <div class="preview-head"><h3>Preview</h3><div class="mode-switch segmented" aria-label="Preview processing">
+          <button data-preview="raw" aria-pressed="true">Raw</button><button data-preview="plotted" aria-pressed="false">As plotted</button>
+        </div></div>
+        <div id="preview-graph" class="preview-graph" title="Drag the preview onto the plot">
+          <canvas id="preview-chart" role="img" aria-label="Selected spectrum preview"></canvas>
+          <p id="preview-empty">Select a spectrum to preview it.</p>
+        </div>
+        <div id="preview-info" class="preview-info" aria-live="polite"></div>
+        <div class="preview-actions">
+          <button id="add-spectrum" class="button secondary" disabled><span aria-hidden="true">+</span> Add to plot</button>
+          <a id="raw-download" class="icon-button" title="Download original spectrum file" aria-label="Download original spectrum file" hidden>↓</a>
+        </div>
+      </section>
+    </aside>
+
+    <section class="studio" aria-label="Plot workspace">
+      <div class="studio-head">
+        <div class="studio-heading"><h1 id="project-title">Spectral plot</h1><p id="plot-summary">Loading plot…</p></div>
+        <div class="preset-controls">
+          <label for="presets">Saved plots and examples</label>
+          <div>
+            <select id="presets" aria-label="Saved plots and examples"><option value="">New plot</option></select>
+            <button id="reload-preset" class="icon-button" aria-label="Reload selected plot or example" title="Reload selected plot or example" disabled>↻</button>
+          </div>
+          <div class="saved-plot-actions"><button id="save-preset" class="button quiet compact">Save in My plots…</button><button id="update-preset" class="button quiet compact" hidden>Update saved plot</button></div>
+          <details id="save-help" class="field-help"><summary>Where are my plots saved?</summary><p>The browser keeps one current draft and up to 20 recent drafts when switching plots. Undo lasts only in this tab. Named plots stay under My saved plots in this browser. Browser storage can be cleared.</p><p>Save creates a portable project file in supported Edge and Chrome browsers; Ctrl+S updates that file during this session. Open project reconnects a file after reopening the app. Save as… can replace an existing file. Other browsers offer named browser saves and downloaded project copies.</p><p>Paper 2 plots are examples. Editing one does not change the original.</p></details>
+        </div>
+      </div>
+      <div class="plot-navigation" role="group" aria-label="Plot controls">
+        <div class="history" role="group" aria-label="Edit history">
+          <button id="undo" class="button quiet compact" title="Undo (Ctrl+Z)" aria-label="Undo" aria-keyshortcuts="Control+Z" disabled>↶ Undo</button>
+          <button id="redo" class="button quiet compact" title="Redo (Ctrl+Y or Ctrl+Shift+Z)" aria-label="Redo" aria-keyshortcuts="Control+Y Control+Shift+Z" disabled>↷ Redo</button>
+        </div>
+        <button id="zoom-out" class="button quiet compact" aria-label="Zoom out" title="Zoom out" disabled>−</button>
+        <button id="zoom-in" class="button quiet compact" aria-label="Zoom in" title="Zoom in">+</button>
+        <button id="pan-view" class="button quiet compact" aria-pressed="false" title="Drag the plot to pan">Pan</button>
+        <button id="reset-view" class="button quiet compact" title="Return to the full figure view" disabled>Reset view</button>
+      </div>
+      <div id="plot-stage" class="plot-stage">
+        <figure id="artboard" class="artboard">
+          <canvas id="plot" role="img" tabindex="0" aria-label="Interactive spectral reflectance plot. Select an element to edit, move, or delete it."></canvas>
+          <div id="plot-selection" class="plot-selection" hidden>
+            <span id="rotation-stem" class="rotation-stem" hidden></span>
+            <button id="rotate-plot-label" class="rotation-handle" type="button" title="Drag to rotate spectrum label. Hold Shift to snap to 15°." aria-label="Drag to rotate selected spectrum label" hidden>⟳</button>
+          </div>
+          <div id="selection-tools" class="selection-tools" role="toolbar" aria-label="Selected plot element" hidden>
+            <button id="edit-plot-text" type="button" title="Edit selected text" aria-label="Edit selected text">✎</button>
+            <button id="reset-plot-item" type="button" title="Reset selected element to its original position" aria-label="Reset selected element to its original position">↺</button>
+            <button id="delete-plot-item" type="button" title="Delete selected element (Delete)" aria-label="Delete selected element">×</button>
+          </div>
+          <form id="plot-text-editor" class="plot-text-editor" aria-label="Edit plot text" hidden>
+            <label for="plot-text-value">Edit text</label>
+            <textarea id="plot-text-value" maxlength="300" rows="3"></textarea>
+            <div><button type="submit" class="button primary compact">Apply</button><button type="button" id="cancel-plot-text" class="button quiet compact">Cancel</button></div>
+          </form>
+          <figcaption id="plot-overlay" class="plot-overlay" hidden></figcaption>
+          <div id="tooltip" class="tooltip" hidden></div>
+        </figure>
+      </div>
+      <footer class="studio-foot">
+        <span id="plot-status" aria-live="polite"></span>
+        <div><button id="auto-y" class="button quiet compact" title="Restore automatic reflectance limits" hidden>Auto y</button><button id="fit-range" class="button quiet compact" title="Show the full wavelength range of the visible spectra">Fit wavelengths</button><button id="figure-ratio" class="button quiet compact" aria-pressed="true" title="Toggle between the export aspect ratio and a view that fills the workspace">Actual ratio</button></div>
+      </footer>
+    </section>
+
+    <aside class="inspector panel" aria-label="Plot settings">
+      <div class="panel-head"><span class="panel-symbol" aria-hidden="true">◫</span><h2>Plot settings</h2></div>
+      <div id="inspector-tabs" class="inspector-tabs" role="tablist" aria-label="Settings sections">
+        <button id="tab-plot" data-tab="plot" role="tab" aria-controls="pane-plot" aria-selected="false">Figure</button>
+        <button id="tab-spectra" data-tab="spectra" role="tab" aria-controls="pane-spectra" aria-selected="true">Spectra</button>
+        <button id="tab-bands" data-tab="bands" role="tab" aria-controls="pane-bands" aria-selected="false">Markers</button>
+        <button id="tab-parameters" data-tab="parameters" role="tab" aria-controls="pane-parameters" aria-selected="false">Calculate parameters</button>
+      </div>
+      <div class="inspector-body">
+        <section id="pane-spectra" role="tabpanel" aria-labelledby="tab-spectra">
+          <details id="smoothing-controls" class="parameter-controls">
+            <summary>Smooth spectra</summary>
+            <label>Apply to<select id="smoothing-scope"><option value="selected">Selected spectrum</option><option value="folder">Spectra from a folder</option><option value="all">All plotted spectra</option></select></label>
+            <label id="smoothing-spectrum-field">Spectrum<select id="smoothing-spectrum"></select></label>
+            <label id="smoothing-folder-field" hidden>Source folder<select id="smoothing-folder"></select></label>
+            <label>First pass<select id="smoothing-first"><option value="none">Disabled</option><option value="median">Median</option><option value="mean">Mean</option></select></label>
+            <label>First pass width (samples)<input id="smoothing-first-width" type="number" min="3" max="101" step="2" value="3"></label>
+            <label>Second pass<select id="smoothing-second"><option value="none">Disabled</option><option value="median">Median</option><option value="mean">Mean</option></select></label>
+            <label>Second pass width (samples)<input id="smoothing-second-width" type="number" min="3" max="101" step="2" value="3"></label>
+            <button id="smoothing-apply" class="button primary compact" type="button">Apply smoothing</button>
+            <p class="field-help">Applies to spectra currently on this plot, including hidden spectra. Passes run in order after convolution and before wavelength cropping, continuum removal and normalization. Centered windows shorten at endpoints and gaps. Parameter calculations use original source data. Apply with both passes disabled to remove smoothing.</p>
+            <p id="smoothing-status" class="field-help" role="status"></p>
+          </details>
+          <section class="convolution-controls" aria-label="Spectrometer convolution">
+            <div class="convolution-fields">
+              <label>Convolve to<select id="convolve-instrument"><option value="mastcamz-measured">Mastcam-Z · Measured</option><option value="mastcamz-rice">Mastcam-Z · Original (Melissa Rice)</option><option value="crism">CRISM · Channel resampling</option><option value="omega">OMEGA · Channel resampling</option></select></label>
+              <label>Apply to<select id="convolve-scope"><option value="selected">Selected spectrum</option><option value="all">All visible spectra</option></select></label>
+              <label id="convolve-spectrum-field">Spectrum<select id="convolve-spectrum" aria-label="Spectrum to convolve"></select></label>
+              <button id="convolve-apply" class="button primary compact" type="button">Convolve</button>
+            </div>
+            <div class="convolution-options">
+              <label id="convolve-camera-field">Camera<select id="convolve-camera"><option value="both">Both</option><option value="L">Left</option><option value="R">Right</option></select></label>
+              <label id="convolve-bayer-field" class="check"><input id="convolve-bayer" type="checkbox" checked> Include Bayer RGB</label>
+              <label class="check"><input id="convolve-replace" type="checkbox" checked> Replace prior spectrum</label>
+              <details class="convolution-about"><summary>Method and credit</summary><p id="convolve-about"></p></details>
+            </div>
+            <p id="convolve-report" class="field-help" role="status" aria-live="polite">The original source remains available for restoration. No solar weighting.</p>
+          </section>
+          <div class="section-heading"><h3>Stack order</h3><button id="clear-offsets" class="button quiet compact" title="Set every spectrum’s vertical offset to zero">Clear offsets</button><button id="auto-stack" class="button quiet compact" title="Separate spectra using their plotted reflectance ranges">Auto-stack</button></div>
+          <div id="spectrum-rows" class="spectrum-rows"></div>
+        </section>
+        <section id="pane-parameters" role="tabpanel" aria-labelledby="tab-parameters" hidden>
+          <details id="parameter-controls" class="parameter-controls" open>
+            <summary>Calculate parameters <span id="parameter-active-count"></span></summary>
+            <label>Search parameters<input id="parameter-search" type="search" placeholder="Name, mineral or description" autocomplete="off"></label>
+            <label>Filter<select id="parameter-filter"><option value="all">All parameters</option><option value="crism">CRISM</option><option value="omega">OMEGA</option><option value="experimental">Experimental</option></select></label>
+            <div id="parameter-list" class="parameter-list" role="group" aria-label="Parameters to calculate"></div>
+            <p id="parameter-choice-count" class="field-help"></p>
+            <details class="parameter-help"><summary>Parameter details</summary><div id="parameter-help" class="field-help">Select a parameter to view its recipe.</div></details>
+            <label>Calculate for<select id="parameter-scope"><option value="selected">Selected spectrum</option><option value="all">All visible spectra</option></select></label>
+            <label id="parameter-spectrum-field">Spectrum<select id="parameter-spectrum" aria-label="Spectrum for parameter calculation"></select></label>
+            <div class="parameter-actions"><button id="parameter-calculate" class="button primary compact" type="button">Calculate</button><button id="parameter-clear" class="button quiet compact" type="button">Clear parameters</button></div>
+            <button id="parameter-export-table" class="button quiet compact" type="button">Export calculated parameter results to .csv</button>
+            <label>Significant figures<input id="parameter-precision" type="number" min="1" max="10" step="1" value="3"></label>
+            <p class="field-help">Uses the original spectrum and the parameter’s instrument channels. Plot processing and displayed convolution stay independent. Drag result labels vertically to separate overlaps.</p>
+            <p id="parameter-report" class="field-help" role="status" aria-live="polite"></p>
+            <details id="parameter-results"><summary>Results and diagnostics</summary><div id="parameter-result-list"></div></details>
+          </details>
+        </section>
+        <section id="pane-plot" role="tabpanel" aria-labelledby="tab-plot" hidden>
+          <fieldset>
+            <legend>Figure</legend>
+            <label>Plot title <input data-setting="title" type="text" maxlength="180" placeholder="Untitled figure"></label>
+            <label>Horizontal axis title<input data-setting="xTitle" type="text" maxlength="300"></label>
+            <label>Vertical axis title<input data-setting="yTitle" type="text" maxlength="300" placeholder="Automatic reflectance title"></label>
+            <label class="check"><input data-setting="xTitleVisible" type="checkbox"> Show horizontal axis title</label>
+            <label class="check"><input data-setting="yTitleVisible" type="checkbox"> Show vertical axis title</label>
+            <div class="field-grid">
+              <label>Min wavelength (µm)<input data-setting="xMin" type="number" step="any"></label>
+              <label>Max wavelength (µm)<input data-setting="xMax" type="number" step="any"></label>
+              <label>Min plotted y<input data-setting="yMin" data-optional type="number" step="any" placeholder="Auto"></label>
+              <label>Max plotted y<input data-setting="yMax" data-optional type="number" step="any" placeholder="Auto"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Processing</legend>
+            <label class="check"><input data-setting="continuum" type="checkbox"> Remove linear continuum</label>
+            <label>Normalization<select data-setting="normalization"><option value="none">None</option><option value="minmax">Min–max (0–1)</option><option value="one_at">Normalize to 1 at wavelength</option></select></label>
+            <div id="normalization-controls" class="field-grid" hidden>
+              <label>Reference (µm)<input data-setting="normWavelength" type="number" step="any"></label>
+              <label>Method<select data-setting="normMethod"><option value="nearest">Nearest</option><option value="interp">Interpolate</option></select></label>
+            </div>
+            <label class="check"><input data-setting="maskCO2" type="checkbox"> Fade residual atmospheric CO₂</label>
+            <p id="co2-status" class="field-help" role="status"></p>
+            <button id="co2-enable-all" type="button" class="button quiet compact">Enable CO₂ fade for all plotted spectra</button>
+            <div id="co2-controls" class="field-grid" hidden>
+              <label>From (µm)<input data-setting="co2Min" type="number" step="any"></label>
+              <label>To (µm)<input data-setting="co2Max" type="number" step="any"></label>
+            </div>
+            <label>CO₂ annotation<textarea data-setting="co2Label" maxlength="300" rows="2"></textarea></label>
+            <div class="field-grid">
+              <label>CO₂ label x (µm)<input data-setting="co2LabelX" data-optional type="number" step="any" placeholder="Auto"></label>
+              <label>CO₂ label y<input data-setting="co2LabelY" data-optional type="number" step="any" placeholder="Auto"></label>
+            </div>
+          </fieldset>
+          <fieldset id="legend-settings">
+            <legend>Legend</legend>
+            <label class="check"><input data-setting="legend" type="checkbox"> Show legend</label>
+            <label>Placement<select data-setting="legendPlacement"><option value="inside">Inside the plot</option><option value="outside">Outside, on the right</option></select></label>
+            <div class="field-grid">
+              <label>Horizontal position (%)<input data-setting="legendX" data-optional type="number" min="0" max="100" step="any" placeholder="Auto"></label>
+              <label>Vertical position (%)<input data-setting="legendY" data-optional type="number" min="0" max="100" step="any" placeholder="Auto"></label>
+            </div>
+            <p class="field-help">Position is measured from the top-left of the full figure. Outside placement expands the figure for the legend.</p>
+            <div id="legend-labels"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Appearance and output</legend>
+            <div class="field-grid">
+              <label>Width (in)<input data-setting="width" type="number" min="2" max="30" step="any"></label>
+              <label>Height (in)<input data-setting="height" type="number" min="2" max="30" step="any"></label>
+              <label>Font size (pt)<input data-setting="fontSize" type="number" min="5" max="48" step="any"></label>
+              <label>PNG resolution<select data-setting="dpi"><option value="150">150 dpi</option><option value="300">300 dpi</option><option value="600">600 dpi</option></select></label>
+            </div>
+            <label class="check"><input data-setting="spectrumLabels" type="checkbox"> Label spectra</label>
+            <label class="check"><input data-setting="bandLabels" type="checkbox"> Label markers</label>
+            <label class="check"><input data-setting="grid" type="checkbox"> Show grid</label>
+            <label class="check"><input data-setting="yTicks" type="checkbox"> Show reflectance ticks</label>
+            <label class="check"><input id="ginkgo-visits" type="checkbox" checked> Ginkgo visits</label>
+            <button id="ginkgo-show-now" type="button" class="button secondary compact" title="Preview a random Ginkgo image and location without changing automatic visits">Show Ginkgo now</button>
+          </fieldset>
+        </section>
+        <section id="pane-bands" role="tabpanel" aria-labelledby="tab-bands" hidden>
+          <div class="section-heading"><h3>Markers</h3><button id="add-band" class="button quiet compact"><span aria-hidden="true">+</span> Add marker</button></div>
+          <fieldset>
+            <legend>Placement and labels</legend>
+            <label class="check"><input data-setting="snapBands" type="checkbox"> Snap to sampled wavelengths</label>
+            <label>Wavelength label decimal places<input data-setting="bandLabelDecimals" data-optional type="number" min="0" max="12" step="1" placeholder="Auto"></label>
+          </fieldset>
+          <p class="field-help">Double-click the plot to add a marker. Wavelength labels default to two decimal places; clear the decimal setting to explicitly select Auto. Blank labels show the wavelength. Use {wavelength} in custom label text to include the live value.</p>
+          <div id="band-rows" class="band-rows"></div>
+        </section>
+      </div>
+      <div class="panel-footer"><div class="ginkgo-perch" aria-hidden="true"><span><img class="ginkgo-portrait" alt="" draggable="false"></span></div><span class="status-dot"></span><span id="inspector-status">Ready to edit</span></div>
+    </aside>
+  </main>
+
+  <input id="spectrum-files" type="file" accept=".csv,.tsv,.txt" multiple hidden>
+  <input id="spectrum-folder" type="file" webkitdirectory multiple hidden>
+  <input id="library-folder" type="file" webkitdirectory multiple hidden>
+  <input id="project-file" type="file" accept=".json,application/json" hidden>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="drag-ghost" class="drag-ghost" aria-hidden="true" hidden></div>
+  <dialog id="preset-dialog" aria-labelledby="preset-dialog-title">
+    <form id="preset-form">
+      <h2 id="preset-dialog-title">Save in My plots</h2>
+      <label>Plot name<input id="preset-name" type="text" maxlength="120" required autocomplete="off"></label>
+      <p class="field-help">Stores this layout and its imported spectra in this browser. Use Save project file as… for a portable file. Save or Ctrl+S updates a named plot when no project file is connected.</p>
+      <label id="replace-preset-label" class="check" hidden><input id="replace-preset" type="checkbox"><span id="replace-preset-text"></span></label>
+      <p id="preset-error" role="alert" hidden></p>
+      <div class="preset-dialog-actions">
+        <button id="cancel-preset" class="button quiet" type="button">Cancel</button>
+        <button id="confirm-preset" class="button primary" type="submit">Save plot</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="library-report" aria-labelledby="library-report-title">
+    <h2 id="library-report-title">Library refresh report</h2>
+    <p id="library-report-summary" role="status"></p>
+    <ul id="library-report-list"></ul>
+    <div class="preset-dialog-actions"><button id="download-library" type="button" class="button secondary" hidden>Download updated GinkgoPlot</button><button id="close-library-report" type="button" class="button primary">Close</button></div>
+  </dialog>
+  <noscript>Enable JavaScript to use GinkgoPlot.</noscript>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

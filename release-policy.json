@@ -1,0 +1,87 @@
+{
+  "version": "0.2.0",
+  "versionLabel": "0.2",
+  "expectedSpectrumCount": 2322,
+  "excludedSpectra": [
+    {
+      "filename": "100C_KAO103.csv",
+      "sha256": "526cf43a0874c4293b97bce2aeaf804c605f1444502020bf847cb927480c66a3",
+      "curveSha256": "8ee19d032d4dd5f1e64bd24f7bbcdfcc1a0bb7f916b454865827d24ead836b29",
+      "ids": [
+        "spectrum-7c1757460691cc0c61fccca3d22c26ea82c9caca17cb962b5641744e470a94b4"
+      ]
+    },
+    {
+      "filename": "200C_KAO103.csv",
+      "sha256": "0c4cf828d2cf715a52faba6fb7944826716edb15e34d8f9bc64e2e9a3307a421",
+      "curveSha256": "9830d411ca342dd2ff55cdf08edd6bba9603ef49d272352557b3cf75a390ed5b",
+      "ids": [
+        "spectrum-b7dbdb751f82dafce39254a08e798f996e8691cd4dfa19d6260f30b1fd9da256"
+      ]
+    },
+    {
+      "filename": "300C_KAO103.csv",
+      "sha256": "4fb70f5013267e2bdefb4fdd2e816f933a855fcdb50aa97163a2d7a22bf640fb",
+      "curveSha256": "ee5d217eaa1f195590866fb3ad97b8d497110cc39c79446a73f608066b4e696c",
+      "ids": [
+        "spectrum-1f121424d40f0a10b14f25d6439105bbe2127a5f8e3dbe9b238a3bbf103154bb"
+      ]
+    },
+    {
+      "filename": "400C_KAO103.csv",
+      "sha256": "8002cf61c968b9a7b5c72c95cdefff148007b85648697b366bbe268e93315845",
+      "curveSha256": "cda7b3268ab8915acba8cc61530a28ffbab4122f1f3c0832ef6c350ce11a12a8",
+      "ids": [
+        "spectrum-3c0b709a3e011a8ec53a3f5b304f7958feb0a972ca5395077f49dad5fca2f2a6"
+      ]
+    },
+    {
+      "filename": "500C_KAO103.csv",
+      "sha256": "53d30c6697eecb058906ee2a0b5532dc741821cbf4ad8fec86a2c9c9c2a1da2d",
+      "curveSha256": "c4cb1450760fb4de570fd4980eda0ef74f68b800fecf54ac53c0d9d82b9f4e9f",
+      "ids": [
+        "spectrum-7838e1adde0b721377ae8573ef1c4749910ece1f95ff948c9b508889adc7c151"
+      ]
+    },
+    {
+      "filename": "600C_KAO103.csv",
+      "sha256": "539fd68534a615e2612a34055ec251aec95c3094ceb4888739268e08802cefbf",
+      "curveSha256": "ca1ce5222298c6f1eb7033bc317e27e8b3dd315c7877815fde2b057ebbb58712",
+      "ids": [
+        "spectrum-04c6c21d9faa9986f9b76cd17a85d580b24d541cb881a7fcef5b37e562beb212"
+      ]
+    },
+    {
+      "filename": "700C_KAO103.csv",
+      "sha256": "4d2cbee8bc9bb0784d0e6dd39fc3f0ddeb1c87fe4f2f3d20a65497032dd66773",
+      "curveSha256": "21625319e4c09b5f790ff776e97db16c0270c4320647e6115e1a94c3e9c38204",
+      "ids": [
+        "spectrum-f01ca167c2204afcede38fe818c25422823130c46193ca28e892798dcdbc8cac"
+      ]
+    },
+    {
+      "filename": "800C_KAO103.csv",
+      "sha256": "52e778f2d9cfc8f2d76730567919528fdae73eecab4ad05d48828f1715f3418c",
+      "curveSha256": "6c0622ae60c945cfd5f47a71a347705489461c561d95756f65c21cea1f715668",
+      "ids": [
+        "spectrum-5cc7538d809ffa181c76d15c17dc4a898ce677b7d9a75db0807383c91dd00be1"
+      ]
+    },
+    {
+      "filename": "900C_KAO103.csv",
+      "sha256": "c43d0b718c8142c3d8aeadf1754cc29b76d33dda83fa3dcf29074464d0e5de45",
+      "curveSha256": "da471c7ad925eee274798067ddfc77655a9b6b2ea9944c0b6a41049540d98a1a",
+      "ids": [
+        "spectrum-6d5dc6241d32d1288945a3d9b49b2fcda7babf67bb14a256bbeeccd102f5bf1b"
+      ]
+    },
+    {
+      "filename": "ambient_KAO103.csv",
+      "sha256": "e559f847bbd43449d86c48255349254f330c662b9218101f282382d2f66cdf8d",
+      "curveSha256": "0e7efe7b884b581f6b245f517e0818e72111796b63127fa3e798f2e2ae0c4814",
+      "ids": [
+        "spectrum-c1de09a7731b92db62e76e5f47a41ebf2386741fbba90b097a8a80b5724c8ba5"
+      ]
+    }
+  ]
+}

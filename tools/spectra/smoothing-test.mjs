@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import { smoothSpectrum, cleanSmoothing, DEFAULT_SETTINGS, prepareSpectrum } from '../../lib/spectra.mjs';
+import { cleanProject, fresh } from '../../lib/projects.mjs';
+
+const source = { x:[1,2,3,4,5], y:[1,1,10,1,1] };
+const median = {type:'median', width:3}, mean = {type:'mean', width:3};
+assert.equal(smoothSpectrum(source, []), source);
+assert.deepEqual(smoothSpectrum(source, [median]).y, [1,1,1,1,1]);
+assert.deepEqual(smoothSpectrum(source, [mean]).y, [1,4,4,4,1]);
+assert.deepEqual(smoothSpectrum(source, [median, mean]).y, [1,1,1,1,1]);
+assert.deepEqual(smoothSpectrum(source, [mean, median]).y, [2.5,4,4,4,2.5]);
+assert.deepEqual(source.y, [1,1,10,1,1]);
+const gaps = {x:[1,2,3,4,5,6,7], y:[1,1,null,100,100,1,1], segments:['a','a','a','a','a','b','b']};
+assert.deepEqual(smoothSpectrum(gaps,[mean]).y, gaps.y);
+const breaks = {...source, y:[1,1,10,10,10], breaks:[false,false,true,false,false]};
+assert.deepEqual(smoothSpectrum(breaks,[mean]).y, breaks.y);
+assert.deepEqual(smoothSpectrum({x:[1], y:[5]},[{type:'mean',width:101}]).y,[5]);
+for (const width of [0,2,4,3.5,103,NaN]) assert.throws(()=>cleanSmoothing([{type:'mean',width}]));
+assert.throws(()=>cleanSmoothing([{type:'bad',width:3}]));
+assert.throws(()=>cleanSmoothing([mean,mean,mean]));
+const project = {...fresh(), spectra:[{id:'test',smoothing:[median,mean]}]};
+assert.deepEqual(cleanProject(project,()=>true).spectra[0].smoothing,[median,mean]);
+assert.deepEqual(cleanProject({...fresh(),spectra:[{id:'legacy'}]},()=>true).spectra[0].smoothing,[]);
+assert.deepEqual(prepareSpectrum(smoothSpectrum(source,[mean]),{...DEFAULT_SETTINGS,xMin:2,xMax:4}).y,[4,4,4]);
+assert.equal(DEFAULT_SETTINGS.co2Min,1.94); assert.equal(DEFAULT_SETTINGS.co2Max,2.11);
+console.log('Passed smoothing order, gap preservation, validation, crop order, persistence and defaults.');
