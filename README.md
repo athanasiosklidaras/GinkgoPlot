@@ -6,6 +6,10 @@ Created by **Thanos Klidaras**, with assistance from LLMs through OpenAI's ChatG
 
 Open **GinkgoPlot.html** in Microsoft Edge or Google Chrome on Windows or macOS. First launch opens the **Acid sulfates** example; later launches restore the current browser draft when available. The 16 Paper 2 figures and the Acid sulfates startup plot are optional examples under **Saved plots and examples → Examples · Paper 2**. The app includes the Paper 2 and VISOR Al spectra libraries. **Start GinkgoPlot.cmd** is an optional Windows shortcut; opening the HTML file directly works without a command file. Node.js is not needed to use the app or refresh its spectrum library.
 
+Tutorial (v0.2):
+
+https://github.com/user-attachments/assets/8de65cee-fc3f-42e1-bd86-36fca6f9a416
+
 ## Build and export a plot
 
 1. Start with **New plot**, open one of **My saved plots**, or choose an example under **Saved plots and examples**. New plots start square. Examples restore their original figure dimensions, and both width and height are editable under **Figure**.
